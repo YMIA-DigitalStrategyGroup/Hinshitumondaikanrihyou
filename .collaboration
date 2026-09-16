@@ -575,5 +575,15 @@
   {
     "ModuleName": "PCPage/品質問題管理表_月設定",
     "ModuleType": 1
+  },
+  {
+    "ModuleName": "ServerCommand/サーバーサイドコマンド3",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-09-16T17:08:13.1016629+09:00",
+    "ModuleType": 15
   }
 ]
