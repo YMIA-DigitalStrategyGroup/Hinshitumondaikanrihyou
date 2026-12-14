@@ -34,7 +34,12 @@
     },
     "InLogicalVisibleIndexes": [
       0,
-      1
+      1,
+      50,
+      51,
+      52,
+      53,
+      54
     ],
     "Count": 55
   },
@@ -97,8 +102,7 @@
     "7,33": "IF(AH8=\"\",0,AH8)",
     "7,107": "IF(LEFT(CLEAN(TRIM(SUBSTITUTE(CQ8,CHAR(160),\"\"))),1)=\"W\",MID(CLEAN(TRIM(SUBSTITUTE(CQ8,CHAR(160),\"\"))),2,6),\"-\")",
     "28,27": "M29+R29+W29",
-    "28,34": "ODATA(\"tknow?$select=SEKININBUMON&$filter=W_NBR eq \"&IF(ISBLANK(C29),\"null\",\"'\"&C29&\"'\"))",
-    "28,50": "IFERROR(ODATA(\"mname?$select=MEISHO&$filter=MEISHO_KUBUN eq 208 and MEISHO_CODE eq \"&IF(ISBLANK(AI29),\"null\",AI29)),\"-\")"
+    "28,34": "ODATA(\"tknow?$select=SEKININBUMON&$filter=W_NBR eq \"&IF(ISBLANK(C29),\"null\",\"'\"&C29&\"'\"))"
   },
   "AttachInfos": {
     "0,24": {
@@ -864,7 +868,7 @@
                     "MessageFormula": "集計完了しました。"
                   }
                 ],
-                "ID": "7cd96b25-312d-46db-9ac8-ccf0a835e4d1"
+                "ID": "9cdda070-1df9-48a2-8ca3-92255ce32757"
               }
             ]
           }
@@ -1096,6 +1100,42 @@
         ]
       }
     },
+    "28,50": {
+      "BindingInfo": {
+        "TableName": "品質問題_Fコスト集計版",
+        "ColumnName": "W番号",
+        "GUID": "0a841bc1-22c1-4b09-8b90-6b75be3714dd",
+        "RelationBinding": {
+          "RelatedTable": "tknow",
+          "RelatedColumn": "W_NBR",
+          "DisplayColumn": "SEKININBUMON"
+        }
+      },
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "IsBounding": true,
+        "DataSource": "mname",
+        "ValueColumnBindingInfo": {
+          "TableName": "mname",
+          "ColumnName": "MEISHO_CODE",
+          "GUID": "140a5dca-adda-4dba-854a-28fa0d5a3cfc"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "mname",
+          "ColumnName": "MEISHO",
+          "GUID": "661d9ddd-8ecf-4445-8157-22e333046c1c"
+        },
+        "ItemsQuery": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "mname",
+            "ColumnName": "MEISHO_KUBUN",
+            "GUID": "c4859e8d-da6f-42b2-80f1-f76ecf765c83"
+          },
+          "Value": "208"
+        }
+      }
+    },
     "45,1": {
       "CellType": {
         "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
@@ -1162,7 +1202,7 @@
                     "MessageFormula": "更新完了しました。"
                   }
                 ],
-                "ID": "5ab0286c-d2f6-45df-aaf0-f2c8bb10e9ca"
+                "ID": "d2707534-0d13-489f-9f6e-2b57c4ddcee1"
               }
             ]
           }
@@ -4398,10 +4438,11 @@
       ]
     },
     "RowBreakLines": [],
-    "RepeatRangeSettings": []
+    "RepeatRangeSettings": [],
+    "RelatedDataTableName": "品質問題_Fコスト集計版"
   },
   "PrintInfo": {
     "PaperSize": {},
     "Margin": {}
   }
-}//dPvbWud6/HOacK1lUxvYYrFsPiH89EDjMtNXS8VaWZApBJ9UBxBTLNC9HEwV0UH4c9rlYin0uMPnWrGLuKP3RDeB9Ml+YZnySVw2PJnbw5zC4YzoblaXuUULevF3vZGRHP50f/quptsobKK+OxMvwWmhuiNpQOa0pTzyXz9UiAFaR3nWDF/rPpmEvDhVu4YPBj++qSQ4REbG/lX2DQAeQ8ANOlE9QFy25ykEEDlwOf1GaDI/HgGfmRUELGJdlUmPRsyOPDx/xUGMm8pMyNG/ME6yzc3RGaYGv8ahw8SXG7gwBWnx02wuCz4ienalSg4s0nPmEVmALOy2Y4iUwIFb04aR2FYHZOy80u0Y/XUkW/Gi2qckKtXRIC1S7vXsmqYMUXofNcOz9aAUi7KR++E+xJzAFdq6+GXCXd5acVQSjKbu7HxNw5A4oNvyyrr+8eBnVzxkTUrh+Jz0OVlowjG1bOPy7In9wLw/fpxd6omXAa7pSjyn3d6fRhvSFL/7xE3nlyivl+SIawLDmnRYXCcFfLhvDZ+jL6BRrhSH1SRQwQ7OxrHQFSmmsxXKwIisuAlorgrpWZgLWNI8pEj53pjACHmlcKt1OInBPR4MYYWmm5X5t9WhmdHpOynegYLsecDQ9vLIT47g5wslp79Yy4F98f4Ej/Xrlu6EoBmP8xXcuALLUhQIZ9i2agMdKm+QSs7NH03IUe2TAJnuNeKsBLuby9NSxnhUo60OYG6R6++hSzEuj4f5/V5KSO5N/z/nnfJuCAhc3zdzYREPxW1hgq1B6eJs+I7o9zfluKJu8WrlbueWNn7Bg0af37fp9qWHZgSXCQos0rugTQLzy3Y91Gxh/q/2vmbf05bYk993e+Tx7TOyj+msVbPVf+azgzlWdVWLzb7IeTA1sCj6QVhX0YMonA==|920
+}//s/IbOqe1hGT4hF39WHXeyDuZu7zeebCZBleaeKHceAKYxn69younBmhX6QBIwj253vN0LUBSV8T6s4z6ObvbO8ZeEBrg4yEtHGVWh7VCUA3rwIHHMj7Tngi8bZBpjZQJ1ZQzGbIiiF1T4dSpGHOCJE4cI+lww5+DAP/vSPHR6SNDLHzMKXKETVugHvOWy4Mab3K3K0dpTJqQ7+z/5MhqJfDJCzyhBhZRPrmmZ/CpqOZ0ZI3r+TCjtbzEjyvnDVLITxeTqBkl+R+723JLMr2GXRAl5J8zmKKDdGod1Fjyhxw21b4+jr1vSBq5Z95OPT7lAj9LCX4gnKS4nJe1oqWn5RQ8jLD6HgHCZTUpBaZOop09dlTrvxMeoqEQ9HauGJjJ+qZUaXRriyNt+oE8VsSuYqC4dhtRqbqBzyZUV/wB1XLcfDy4JIfKFPTL5iRQRsL8A8+bBMIUCw4bD2uGdu/kPGPNHxJCzBU1GSY66l4+SmqJNvxtnqIkpYz/7wI9vMxgdJ7dX9aMlk87ZrS0Cn1l627v5Tur2QqYzx2RV1yXrIVK8ZxK+ZYZ5x/jWQmAdadHQv6Z+RlHAbfes6BQRmSn/rxUgHw0+0LhY+RNa4Koyyg/xk1a+2eFwtpVihHybUcV/0lSqbREI9yxBhwpVBkcvz3k3+dQgKBGSXakR0ptANZ1OitUMNwOpBKJ/Hx9a17XPWLgK/6EfESu1MRrW9s8jJ136jenN8ZMCKDeOoWctrq8qNFgTOQyjbTXLRZnFd13/uFJlovXSJdQ6gnFQqXsbqw2ope4CB/rG6Yd49IurL9sZ2mpexDgCxDMaCOQ9bUK+ye0fk3adlmrXWhrTA7BMHgG18yihiW3GQ6QKZoyr03XR+jwVz/zjTMt+tOYAyPhOut+s1jewG4iEZS1llFEkA==|920

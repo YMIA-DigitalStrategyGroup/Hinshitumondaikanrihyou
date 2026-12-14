@@ -113,8 +113,8 @@
   ],
   "Relations": [
     {
-      "PrimaryTable": "積極対策管理",
-      "PrimaryColumn": "W番号",
+      "PrimaryTable": "tknow",
+      "PrimaryColumn": "W_NBR",
       "ForeignTable": "品質問題_Fコスト集計版",
       "ForeignColumn": "W番号"
     }
