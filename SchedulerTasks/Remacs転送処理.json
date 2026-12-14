@@ -1,0 +1,32 @@
+{
+  "Name": "Remacs転送処理",
+  "Enabled": true,
+  "Triggers": [
+    {
+      "$type": "Forguncy.SaveLoad.OneTimeScheduleTriggerSaveData, ServerDesignerCommon",
+      "StartDateTime": 46370.0,
+      "ScheduleRunInDebugServer": false
+    }
+  ],
+  "Commands": [
+    {
+      "$type": "ServerDesignerCommon.Command.ExecuteSqlCommand, ServerDesignerCommon",
+      "ConnStrId": "MySql1",
+      "Params": {},
+      "SqlStatement": "DELETE from `tknow` where `HASSEI_KUBUN` = 2",
+      "ID": "38644171df9b401ba226bbf0e80ff1b6",
+      "Comments": "場外の情報いったん全部削除する"
+    },
+    {
+      "$type": "Forguncy.Model.CallStoredProcedureCommand, ServerDesignerCommon",
+      "ConnectionStringID": "Sql品質保証部ストアド用",
+      "Name": "ymia_sp_update_remacs",
+      "DisplayNameInDesigner": "[dbo].[ymia_sp_update_remacs]",
+      "Parmeters": [],
+      "AllowAcessRoleList": [
+        "FGC_LoginUser"
+      ],
+      "ID": "38c0bef31ae54afeb25bbb1e289da4b9"
+    }
+  ]
+}

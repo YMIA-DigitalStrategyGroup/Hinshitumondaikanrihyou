@@ -18,5 +18,15 @@
     "ConnectionString": "d4mpsqaKu9ZBdUh8KEaFavyAN86HHMr7D8fUK1Rd6SRk4dNV/On/URYVjkEej5uT3yulTwD7wfu37PkM0vcn29+UO0UaYoQzYCZEqnNo1CIPT9SzuCsjkRnzwwQOVKYq33Qam0/iica/sqin6HdML84xYiLqHAaFNC4QGq+4UI49gfVIkqu2nrpRqFgKhOG9",
     "DataBaseType": "347a1ed5-25f0-4a4b-846c-8d69cedcf33d",
     "ID": "Sql経営管理部"
+  },
+  {
+    "ConnectionString": "IF8sFdNWUSrvVLXtVyY8cUjUKQzsc2KJR+eLrFaNiumDgDPWsVvvIdFJaHjJNV/SQTdN62IcTjr6fJUz1Vp3NywJ+nrQ95/OE2Kd2XYiVjqRuQ5WVPhTuAceUlNdRvw2hwMCWt9ridq1E6rYN3RhG+MsoAKTUIIVkHAiMDMx8GM=",
+    "DataBaseType": "6f9b2f11-4f6a-43db-9b65-bbd46872e09d",
+    "ID": "MySql1"
+  },
+  {
+    "ConnectionString": "d4mpsqaKu9ZBdUh8KEaFavyAN86HHMr7D8fUK1Rd6SS3kwtGpU0pryVvqg9UxQQAFEhM+iJHGkVDmo1hWUu9vd2iG6NWHhLojt5nDTY2x93aS62LHWN+0goqgUatiGOS/DZiwvn1j/IB8nKVM7vWnr1EZ39DRXZmaUik2p398uI=",
+    "DataBaseType": "347a1ed5-25f0-4a4b-846c-8d69cedcf33d",
+    "ID": "Sql品質保証部ストアド用"
   }
 ]
