@@ -221,7 +221,17 @@
   },
   {
     "ModuleName": "PCPage/クレームリスト_新規作成",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME005185",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T15:52:22.293655+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\クレームリスト関連\\クレームリスト_新規作成.json",
+      "Pages\\クレームリスト関連\\クレームリスト_新規作成.rd"
+    ]
   },
   {
     "ModuleName": "PCPage/クレームリスト_管理表",
