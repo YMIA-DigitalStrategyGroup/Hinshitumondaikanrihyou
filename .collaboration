@@ -201,7 +201,17 @@
   },
   {
     "ModuleName": "PCPage/進捗管理表",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME005185",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T16:56:50.2654699+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\進捗管理表関連\\進捗管理表.json",
+      "Pages\\進捗管理表関連\\進捗管理表.rd"
+    ]
   },
   {
     "ModuleName": "PCPage/進捗管理表_新規作成",
