@@ -500,6 +500,7 @@
     "24,1": "SEAQ番号",
     "24,15": "参",
     "24,18": "納入年月",
+    "26,1": "担当者　※",
     "26,18": "事故年月 ※",
     "28,27": "年月日取得",
     "30,1": "部品又は場所別　※",
@@ -766,6 +767,42 @@
       "CellType": {
         "$type": "Forguncy.DateCellType, ServerDesignerCommon",
         "TemplateKey": "_RS_LightLine_Translucent_SmallRoundCorner_Normal1"
+      }
+    },
+    "26,8": {
+      "BindingInfo": {
+        "TableName": "tknow",
+        "ColumnName": "TOROKUSHA_CODE",
+        "GUID": "86687ec1-e784-4882-82e1-c46df17b5504"
+      },
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "TemplateKey": "_RS_LightLine_Translucent_SmallRoundCorner_Normal1",
+        "Items": [
+          {
+            "Value": "ME013145",
+            "DisplayValue": "木下"
+          },
+          {
+            "Value": "ME031461",
+            "DisplayValue": "高茂"
+          },
+          {
+            "Value": "AA380541",
+            "DisplayValue": "時枝"
+          },
+          {
+            "Value": "ME049077",
+            "DisplayValue": "野口"
+          },
+          {
+            "Value": "ME005185",
+            "DisplayValue": "梅木"
+          }
+        ]
+      },
+      "DataValidationInfo": {
+        "IgnoreBlank": false
       }
     },
     "26,25": {
@@ -1268,7 +1305,7 @@
                     ]
                   }
                 ],
-                "ID": "2d7b6fec-5445-418f-956f-5687bc299f14"
+                "ID": "40b89223-3c95-433b-a021-3461c446fa76"
               },
               {
                 "Condition": {
@@ -1316,7 +1353,7 @@
                     ]
                   }
                 ],
-                "ID": "c6153904-c691-4a00-842a-dea41a12ac10"
+                "ID": "b604ea9d-46de-46d6-8d0c-9f0fb23949bd"
               },
               {
                 "Condition": {
@@ -1364,7 +1401,7 @@
                     ]
                   }
                 ],
-                "ID": "e4558c79-bb8d-4404-a6a0-4eb458739cc3"
+                "ID": "5990cec9-085f-43b7-a024-90137f6fff16"
               },
               {
                 "CommandList": [
@@ -1381,7 +1418,7 @@
                     ]
                   }
                 ],
-                "ID": "d662a9e6-3a7d-48d0-accd-e1cf28bf4a3e"
+                "ID": "bc640453-6881-4642-b741-4ca5082ae718"
               }
             ]
           }
@@ -1691,7 +1728,7 @@
                             "$type": "Forguncy.Model.StopCommand, ServerDesignerCommon"
                           }
                         ],
-                        "ID": "909ee803-a1e9-457a-bd54-87c8b2a220c8"
+                        "ID": "01b9800a-fa6e-42cf-b252-8ad59932c5ba"
                       }
                     ],
                     "Disabled": true
@@ -1827,7 +1864,7 @@
                             ]
                           }
                         ],
-                        "ID": "7edd19ba-d098-4cd0-a4ff-fe51bf50b8bc"
+                        "ID": "9d3584bc-5ddb-48e4-ab88-4526c107cf12"
                       }
                     ]
                   },
@@ -1840,7 +1877,7 @@
                     "ReloadData": true
                   }
                 ],
-                "ID": "17e7b979-c44f-4641-b641-3287851ec999"
+                "ID": "dd3245d7-3f57-4621-b057-b7586824ce67"
               }
             ]
           }
@@ -1902,7 +1939,7 @@
                     ]
                   }
                 ],
-                "ID": "806c88f7-4e9f-468a-ae61-d2b587409f56"
+                "ID": "6a881ff1-b7ce-475a-8394-b9c09c4eec99"
               },
               {
                 "Condition": {
@@ -1950,7 +1987,7 @@
                     ]
                   }
                 ],
-                "ID": "5240c097-eba5-4e2f-a250-f48617afe57d"
+                "ID": "d6b6c320-2828-4d0c-8424-99465912852d"
               },
               {
                 "Condition": {
@@ -1998,7 +2035,7 @@
                     ]
                   }
                 ],
-                "ID": "0efaf7d3-f130-4b04-90d3-83dadf28dfde"
+                "ID": "abe7a1b0-f36e-4247-8ab1-99d5f82cede3"
               },
               {
                 "CommandList": [
@@ -2015,7 +2052,7 @@
                     ]
                   }
                 ],
-                "ID": "af967546-6643-458e-913a-197f04f502ce"
+                "ID": "45bfe52a-3050-4a34-816a-454fba8bb555"
               }
             ]
           }
@@ -3253,6 +3290,22 @@
       "25,31": 16,
       "25,32": 16,
       "25,33": 17,
+      "26,1": 46,
+      "26,2": 2,
+      "26,3": 2,
+      "26,4": 2,
+      "26,5": 2,
+      "26,6": 2,
+      "26,7": 2,
+      "26,8": 37,
+      "26,9": 33,
+      "26,10": 33,
+      "26,11": 33,
+      "26,12": 33,
+      "26,13": 33,
+      "26,14": 33,
+      "26,15": 33,
+      "26,16": 35,
       "26,18": 46,
       "26,19": 2,
       "26,20": 2,
@@ -3269,6 +3322,22 @@
       "26,31": 33,
       "26,32": 33,
       "26,33": 35,
+      "27,1": 2,
+      "27,2": 2,
+      "27,3": 2,
+      "27,4": 2,
+      "27,5": 2,
+      "27,6": 2,
+      "27,7": 2,
+      "27,8": 36,
+      "27,9": 16,
+      "27,10": 16,
+      "27,11": 16,
+      "27,12": 16,
+      "27,13": 16,
+      "27,14": 16,
+      "27,15": 16,
+      "27,16": 17,
       "27,18": 2,
       "27,19": 2,
       "27,20": 2,
@@ -4706,7 +4775,9 @@
     "83,21,2,7",
     "83,28,2,9",
     "22,25,2,9",
-    "24,25,2,9"
+    "24,25,2,9",
+    "26,1,2,7",
+    "26,8,2,9"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -4741,7 +4812,7 @@
                 ]
               }
             ],
-            "ID": "1556c91b-a633-4129-97ca-0f0a799bc77c"
+            "ID": "fcc5c073-14dd-41e7-81ea-b608a1bdfecd"
           },
           {
             "CommandList": [
@@ -4758,7 +4829,7 @@
                 ]
               }
             ],
-            "ID": "0d842290-8ef0-4bb8-85a2-6ec0070682d0"
+            "ID": "6415f62d-e845-4374-b24e-48e577864dc1"
           }
         ]
       }
@@ -4779,10 +4850,10 @@
     },
     "RowBreakLines": [],
     "RepeatRangeSettings": [],
-    "RelatedDataTableName": "品質問題_進捗管理表"
+    "RelatedDataTableName": "tknow"
   },
   "PrintInfo": {
     "PaperSize": {},
     "Margin": {}
   }
-}//MrNHUwLERa0bb18wiGkfWJmErvhm+iDapm3lzzsuSz0cp+cU7nkbdUcCLOyOx2kiP5bUR/Ck3SQmFn9ZWFnEgREXEkx6dLpuJHceaYI+QzbYkkbk4+S6VyIOu+gUDjqMOAButvyytOAvva09BpVlEeEbWaZR+7rjDBaKW7IWYgC5B3yEya/qhHxZ6VSP0wCTzaza8ZSYkUGUd4qLMq2XafLjaPNQJJr5ggoRwNUYfNqSX5MY817Mvf7pDROznbj4O5YpOHmkcdsOlji4pvMNoX1F5NJIDqT7JV4D627wQPlX6FTc/St4g5dAl6tYOxMRu316RVrO7C2wRnIEA4m/+zMmrDnNAZfjqHKcM2CwUYapJ3zrO/3D/3rm6PBG0WaL9upsskTnnw8Sb/pVCmMEK76bo6rXQjWBt6kgKoU/8PyFSwFIENyw1fHSVuUrFfQBnLEVeAB4bDnGu8pa8s9ZRIdU/MUW7ewkZfSBiiR+zaFMH1719uelMfM8AJIpDbYjUZX1dpQgg7V8YgJ9U50QaNgTNsK4VoaP1p5UTLDrBIfjWISG7pAXpop3ivssGzXokAX496Qb8CudUuP/sn2xZAffKxB8mCyjNrYP7ztKyLWRE5ekFhWDj1R4/EYQGdc/hQHGLDKehAI/EUb8IjYkrkIHoqTIBEdy63+ZiX2V6NXRbfzQvuIrCMfX85ZrEaA8s9jiYdPVZ/a3YmH6kh1y82YT2LKXIbLOK9ZvZr/Uk6IQesNb09nZ0eqRbvb2wHn9huF2+sGnu5P/dAOQmR8ciZzoIRQnmTLmJxkBcvh1lBBiEpUHwnA2roHhlACrRywj46dNTxGOrzOuQ67ksdstK4bUfN0CzVxYgGHOO0rvsl7QwMbIheDlS3doMj06nCldVCwacmHBkixq5aoqAMoX6g==|920
+}//YAjMbQiWbSouCIf9awomgVNitg89pUPFAZfg+sALBEDiZ4e1rGzv2QRwflh9nu2mR5TsvZqxCEyFaYECX8OCNIv9i2JNm0gi29aiKe/I6qts5rCtpMq4d3Vi/KOzUHiIDxhFsgZfP4Vx1rDRxcoreqTLSnluE6JZ3SaAMGTbHmy/WX4MTehYq8zU6BfbYeDfqyVk2LWRwQxCKoEVccHVi3ar4rOOp7TOLHzGMtwz/ajEhjAp2yirxJ4loMpV3SLOQ49g5lUkai4eEL5plhTD2ajHBxV4mOdhdY2I/KlCn1omwuGHdBMegWGUiLiZGDpRXxe5oJvaXXc/Ba0agMGrYflH97JpAKX8y0Kpjmuj/YjNdxnFF66vTV2u2zbPdz+GK+0dWhnSdCKUS70pZYVJ2F/2y949hxzGuWLIxzR4DLMZ4u1oMVwxnL0ESK2f/14tyk3dXb9FRLDbccPUvpaT3Ia2evdWnRuFsKNZLg2lb/F6nx1a0Sk2ucpjnR4v/T3+SEWAEBgKo9pmfivL+IxzYF0uy5OfQlofZa0fHaY1faXMczzOGbWfyPCSzlNrsTz/1fKpJUXHsZWynV5VxKn+9sruHYqRHun1ybrcTq15GXoKS7ymZvTc/p9loexfMDOTbW5aWoeAQCYo8KcZwcVPBSqLwTyMquTtzGUsnU+5GfvqV989/2+z2gJi1i/B6VBLkPa24hpp7HY0pOMHBUjS4aA3jQy39IbjOdJXofbUpNasvLWGVboUHzu25+5nltnOPGrVOmszhAXiv4U5t8lZ09e5OXCfIZ1WqeSZ7mOjRNs73nfYmOJ+oBuEO6s0rpabQwmRdk71USmFh8Ugu+VDHn5hAE+k0N0630K+ToJFzFpCFfUSNkvHg+rHGumYVU+hjPj6WyW5Hrmyo13bH1cxQw==|920

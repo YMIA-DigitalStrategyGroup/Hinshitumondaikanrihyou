@@ -201,17 +201,7 @@
   },
   {
     "ModuleName": "PCPage/進捗管理表",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\ME005185",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-21T16:56:50.2654699+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\進捗管理表関連\\進捗管理表.json",
-      "Pages\\進捗管理表関連\\進捗管理表.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "PCPage/進捗管理表_新規作成",
@@ -231,45 +221,15 @@
   },
   {
     "ModuleName": "PCPage/クレームリスト_新規作成",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\ME005185",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-21T15:52:22.293655+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\クレームリスト関連\\クレームリスト_新規作成.json",
-      "Pages\\クレームリスト関連\\クレームリスト_新規作成.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "PCPage/クレームリスト_管理表",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\ME005185",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-21T15:44:57.1785988+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\クレームリスト関連\\クレームリスト_管理表.json",
-      "Pages\\クレームリスト関連\\クレームリスト_管理表.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "PCPage/クレームリスト_編集画面",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\ME005185",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-21T16:26:16.0693037+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\クレームリスト関連\\クレームリスト_編集画面.json",
-      "Pages\\クレームリスト関連\\クレームリスト_編集画面.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "Pages/クレームリスト関連/クレーム処理指令書",
